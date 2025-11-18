@@ -1,0 +1,7 @@
+
+body { font-family: Arial; background:#f4f4f4; padding:20px; }
+h1 { text-align:center; }
+.grid { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+.card { background:white; padding:15px; width:200px; border-radius:10px; box-shadow:0 0 5px rgba(0,0,0,0.2); text-align:center; }
+.card img { width:100%; }
+button { padding:8px 12px; border:none; background:black; color:white; border-radius:5px; }
